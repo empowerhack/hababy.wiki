@@ -1,0 +1,1 @@
+This section of the wiki tracks the team's progress and provides a record of the goals made per sprint.
