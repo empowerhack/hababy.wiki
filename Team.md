@@ -1,0 +1,1 @@
+The team is made up of [EmpowerHack](http://empowerhack.io) volunteers.
